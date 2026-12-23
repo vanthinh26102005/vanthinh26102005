@@ -13,8 +13,8 @@ const sample = !raw;
 const data = raw ? JSON.parse(raw) : sampleData();
 
 const THEMES = {
-  light: { card: '#FBF3EC', border: '#EAD3CC', text: '#1E0B0C', sub: '#7A5E5A', sq: ['#F1E2DD', '#F7C6BF', '#F08A80', '#E1141A', '#9A0B10'] },
-  dark: { card: '#140A0B', border: '#2E1A1C', text: '#FBF3EC', sub: '#A98F8B', sq: ['#24100F', '#5A0D12', '#9A1218', '#E1141A', '#FF5A5E'] },
+  light: { card: '#F6F8FB', border: '#D8E0EA', text: '#1C2533', sub: '#64748B', sq: ['#E6ECF3', '#C3D4E8', '#93B1D4', '#5B84B8', '#365A8C'] },
+  dark: { card: '#0F141C', border: '#222C3A', text: '#E6EDF5', sub: '#8B9BB0', sq: ['#1A222E', '#27405C', '#3D648C', '#6893C0', '#A3C4E6'] },
 };
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const rect = (x, y, s, fill, r = s * 0.22, h = s) => `<rect x="${x}" y="${y}" width="${s}" height="${h}" rx="${r}" fill="${fill}"/>`;
@@ -126,16 +126,17 @@ function logo(name, x, y, size, fill) {
   const icon = icons['si' + slug[0].toUpperCase() + slug.slice(1)];
   // simple-icons dropped LinkedIn
   const inner = name === 'LinkedIn' ? `<rect width="24" height="24" rx="4" fill="${fill}"/><path d="M5 10h3v9H5zM5 5h3v3H5zM10 10h3v1.5c1-2.3 6-2.5 6 1.8V19h-3v-5c0-2-3-2-3 0v5h-3z" fill="#fff"/>`
+    : name === 'Azure' ? `<path d="M9 3h6L8 21H2zM15.5 6L22 21H9l7-3-4-4z" fill="${fill}"/>`
     : icon ? `<path d="${icon.path}" fill="${fill}"/>`
     : `<path d="M8 6l-6 6 6 6M16 6l6 6-6 6" fill="none" stroke="${fill}" stroke-width="2.5" stroke-linecap="round"/>`;
   return `<g transform="translate(${x} ${y}) scale(${size / 24})">${inner}</g>`;
 }
 function stack(t) {
-  const rows = Math.ceil(cfg.stack.length / 8);
+  const rows = Math.ceil(cfg.stack.length / 9);
   let b = '';
   cfg.stack.forEach((s, i) => {
-    const x = 28 + (i % 8) * 155, y = 24 + Math.floor(i / 8) * 144;
-    b += anim('flip', i * 0.12, rect(x, y, 139, t.sq[0], 14, 128) + logo(s, x + 48, y + 26, 44, t.sq[3]) + text(x + 69, y + 106, s, 15, t.text, 'text-anchor="middle"'));
+    const x = 28 + (i % 9) * 138, y = 24 + Math.floor(i / 9) * 144;
+    b += anim('flip', i * 0.12, rect(x, y, 120, t.sq[0], 14, 128) + logo(s, x + 38, y + 26, 44, t.sq[3]) + text(x + 60, y + 106, s, 13, t.text, 'text-anchor="middle"'));
   });
   return svg(1280, 32 + rows * 144, t, b, 'Stack: ' + cfg.stack.join(', '));
 }

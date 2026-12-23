@@ -5,7 +5,7 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About: Full-stack Engineer Intern @ Bosch; Learning Japanese (N5-N4) and ZK rollups; Led the ARTIUM web and mobile projects; Started Information Technology @ UIT, VNU-HCM"></picture>
 </p>
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Stack: TypeScript, JavaScript, Java, React, Next.js, Angular, React Native, Expo, NestJS, Node.js, Spring Boot, PostgreSQL, Firebase, Docker, GitHub Actions, Solidity"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Stack: TypeScript, JavaScript, Java, React, Next.js, Angular, React Native, Expo, NestJS, Node.js, Spring Boot, PostgreSQL, Firebase, Docker, Azure, Keycloak, GitHub Actions, Solidity"></picture>
 </p>
 <p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="GitHub stats"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Most used languages"></picture>

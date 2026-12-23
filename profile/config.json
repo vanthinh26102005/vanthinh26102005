@@ -10,7 +10,7 @@
     { "message": "Led the ARTIUM web and mobile projects", "date": "2025-2026" },
     { "message": "Started Information Technology @ UIT, VNU-HCM", "date": "2023" }
   ],
-  "stack": ["TypeScript", "JavaScript", "Java", "React", "Next.js", "Angular", "React Native", "Expo", "NestJS", "Node.js", "Spring Boot", "PostgreSQL", "Firebase", "Docker", "GitHub Actions", "Solidity"],
+  "stack": ["TypeScript", "JavaScript", "Java", "React", "Next.js", "Angular", "React Native", "Expo", "NestJS", "Node.js", "Spring Boot", "PostgreSQL", "Firebase", "Docker", "Azure", "Keycloak", "GitHub Actions", "Solidity"],
   "projects": [
     { "name": "artium", "description": "Art ecosystem web platform on microservices. Team project, team lead.", "language": "TypeScript", "tags": ["Next.js", "NestJS"] },
     { "name": "artium-app", "description": "Mobile app for art discovery and social features. Team project, team lead.", "language": "TypeScript", "tags": ["React Native", "Firebase"] },
