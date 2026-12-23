@@ -1,0 +1,25 @@
+{
+  "username": "vanthinh26102005",
+  "name": "THINH",
+  "role": "Full-stack Developer",
+  "location": "Ho Chi Minh City, Vietnam",
+  "avatar": { "tolerance": 18, "shirt": [[50, 336], [109, 324], [115, 295], [240, 295], [250, 332], [288, 336]] },
+  "about": [
+    { "message": "Full-stack Engineer Intern @ Bosch", "date": "Oct 2026" },
+    { "message": "Learning Japanese (N5-N4) and ZK rollups", "date": "2026" },
+    { "message": "Led the ARTIUM web and mobile projects", "date": "2025-2026" },
+    { "message": "Started Information Technology @ UIT, VNU-HCM", "date": "2023" }
+  ],
+  "stack": ["TypeScript", "JavaScript", "Java", "React", "Next.js", "Angular", "React Native", "Expo", "NestJS", "Node.js", "Spring Boot", "PostgreSQL", "Firebase", "Docker", "GitHub Actions", "Solidity"],
+  "projects": [
+    { "name": "artium", "description": "Art ecosystem web platform on microservices. Team project, team lead.", "language": "TypeScript", "tags": ["Next.js", "NestJS"] },
+    { "name": "artium-app", "description": "Mobile app for art discovery and social features. Team project, team lead.", "language": "TypeScript", "tags": ["React Native", "Firebase"] },
+    { "name": "artium-blockchain", "description": "Art marketplace with auctions and escrow on Ethereum Sepolia. Team project.", "language": "TypeScript", "tags": ["Solidity", "Web3"] },
+    { "name": "nckh-ise-blockchain", "description": "Research benchmarks: EPCIS-aware recursive ZK-rollup for EUDR traceability.", "language": "Rust", "tags": ["ZK", "Research"] }
+  ],
+  "links": [
+    { "label": "GitHub", "url": "https://github.com/vanthinh26102005" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/ngovanthinh-uit" },
+    { "label": "Email", "url": "mailto:vanthinh.dev@gmail.com" }
+  ]
+}
